@@ -5,6 +5,8 @@ Android companion that bridges to **AnkiDroid** (ContentProvider API)
 over Connect IQ BLE messaging. The scheduler stays in AnkiDroid — the
 watch only shows cards and reports (ease, timeTaken).
 
+Polityka wydań: A — ~/konfig/dev/polityki/A-tylko-ja.md (ograniczenie „repo publiczne”)
+
 **The data contract lives in [SCHEMA.md](SCHEMA.md) — read it before
 touching either client.** Product decisions: [DECYZJE.md](DECYZJE.md).
 Architecture patterns are deliberately mirrored from
