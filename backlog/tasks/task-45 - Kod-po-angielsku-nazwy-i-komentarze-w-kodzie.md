@@ -4,7 +4,7 @@ title: 'Kod po angielsku: nazwy i komentarze w kodzie'
 status: Done
 assignee: []
 created_date: '2026-12-22 15:42'
-updated_date: '2026-12-22 16:00'
+updated_date: '2026-12-22 17:12'
 labels:
   - kod-po-angielsku
 dependencies: []
@@ -35,4 +35,6 @@ Zbiorczy tiket: dev TASK-34 (apki publiczne).
 
 <!-- SECTION:NOTES:BEGIN -->
 22 XII 2026: przetłumaczono jedyny polski komentarz (4 linie, watch/source/ui/ReviewView.mc, _splitFields). Skan: 0 / 629 komentarzy PL, nazwy czysto. Słowniczek pusty (nic do mapowania), dopisano sekcję 'Code language' w CLAUDE.md. Bez wydania i bez podbicia wersji (decyzja usera 22 XII 2026); zmiana tylko w komentarzu, build nie był potrzebny. Repo publiczne: commit lokalnie, bez pushu.
+
+Wydanie 1.3.3 zegarka wysłane do Connect IQ (/update, 22 XII 2026, na polecenie usera); czeka na zatwierdzenie Garmina. Companion Android bez zmian.
 <!-- SECTION:NOTES:END -->
