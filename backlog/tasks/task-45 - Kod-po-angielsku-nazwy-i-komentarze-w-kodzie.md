@@ -1,9 +1,10 @@
 ---
 id: TASK-45
 title: 'Kod po angielsku: nazwy i komentarze w kodzie'
-status: To Do
+status: Done
 assignee: []
 created_date: '2026-12-22 15:42'
+updated_date: '2026-12-22 16:00'
 labels:
   - kod-po-angielsku
 dependencies: []
@@ -29,3 +30,9 @@ Zrobione, gdy: `python3 ~/konfig/dev/kod-po-angielsku-skan.py .` nie pokazuje po
 
 Zbiorczy tiket: dev TASK-34 (apki publiczne).
 <!-- SECTION:DESCRIPTION:END -->
+
+## Implementation Notes
+
+<!-- SECTION:NOTES:BEGIN -->
+22 XII 2026: przetłumaczono jedyny polski komentarz (4 linie, watch/source/ui/ReviewView.mc, _splitFields). Skan: 0 / 629 komentarzy PL, nazwy czysto. Słowniczek pusty (nic do mapowania), dopisano sekcję 'Code language' w CLAUDE.md. Bez wydania i bez podbicia wersji (decyzja usera 22 XII 2026); zmiana tylko w komentarzu, build nie był potrzebny. Repo publiczne: commit lokalnie, bez pushu.
+<!-- SECTION:NOTES:END -->
