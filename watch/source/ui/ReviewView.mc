@@ -171,10 +171,10 @@ class ReviewView extends WatchUi.View {
         return ms;
     }
 
-    // Ekran zegarka mieści realnie dwa pola. Pierwsza niepusta linia to pole
-    // główne, druga (jeśli jest) idzie pod spodem mniejsza i szara — resztę
-    // odrzucamy. HtmlToText.clean po stronie Androida gwarantuje, że pola
-    // Anki (div/br/p) trafiają tu rozdzielone \n.
+    // The watch screen realistically fits two fields. The first non-empty line
+    // is the primary field; the second (if any) goes below it, smaller and
+    // grey — the rest is dropped. HtmlToText.clean on the Android side
+    // guarantees that Anki fields (div/br/p) arrive here separated by \n.
     private function _splitFields(text as String) as Array {
         if (!(text instanceof String) || text.length() == 0) {
             return ["", ""];

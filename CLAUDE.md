@@ -86,6 +86,14 @@ cd android && ./gradlew assembleRelease lint testDebugUnitTest
 
 <!-- BACKLOG.MD GUIDELINES START -->
 <!-- backlog.md-instructions-version: 1.48.0 -->
+## Code language
+
+Code (identifiers, comments, docstrings) is English (global rule, 22 XII 2026).
+The scan `python3 ~/konfig/dev/kod-po-angielsku-skan.py .` shows 0 Polish
+comments and clean names; there is no Polish/eo vocabulary to map, so the
+glossary is empty. UI strings (watch and Android `strings.xml`) stay Polish
+where they are user-facing. Do not rename wire keys from SCHEMA.md.
+
 <CRITICAL_INSTRUCTION>
 
 ## Backlog.md Workflow
